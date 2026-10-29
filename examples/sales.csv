@@ -1,0 +1,5 @@
+date,order_id,revenue,cost,region
+2026-10-01,A1,1200,800,North
+2026-10-02,A2,900,500,South
+2026-10-02,A2,900,500,South
+2026-10-03,A3,bad,100,East

@@ -1,5 +1,17 @@
 # AI Data Analyst
 
+## Recruiter overview
+
+**Problem:** combining CSVs and checking reporting quality takes manual effort and can hide conflicting records.
+
+**Implementation:** a Node.js server computes statistics, validates CSV structure, isolates session history and produces scheduled snapshot reports. The browser renders charts; an optional Gemini adapter adds explanations.
+
+**Evidence:** seven automated tests passed during the portfolio review, covering KPI aggregation, duplicate/conflict handling, invalid inputs, charts, scheduler behavior and session isolation. These are deterministic tests; live provider responses were not verified.
+
+**Limits:** local-file persistence and in-process schedules are demo infrastructure. No automatic source refresh, email delivery, executed AI-generated SQL, or production multi-user authentication is claimed.
+
+[Setup](SETUP.md) · [Demo guide and sample inputs](DEMO.md)
+
 CSV analysis dashboard with calculated full-file summary statistics, charts, report export and optional Gemini explanations.
 
 ## Run
